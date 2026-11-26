@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+*.pkl
+*.h5
+*.hdf5
+*.fits
+*.fil
+*.dat
+.DS_Store
