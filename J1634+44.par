@@ -1,0 +1,23 @@
+# Ephemeris for CHIME J1634+44 (LPT J1634+44), built from Dong et al. 2025
+# (arXiv:2507.05139, Table 1; CHIME/FRB + CHIME/Pulsar + GBT + VLA TOAs, MJD 58893-60522)
+# Published: P = 841.245895(6) s, Pdot = -9.03(11)e-12 s/s, PEPOCH = 60366 (TDB)
+# This file: F0/F1 derived from those values (F0 = 1/P, F1 = -Pdot/P^2).
+# PEPOCH shifted by +287.7 s (and F0 advanced to match via F1) so that PULSES
+# ARRIVE AT PHASE 0. The published model has an arbitrary phase zero; measured
+# offset against 11 published CHIME burst TOAs: 0.342 +/- 0.005 cycles.
+# Only the 841 s period is modelled; the 4206 s burst pattern (bursts seen in
+# only some 841 s cycles) and any orbit are NOT modelled.
+PSRJ           J1634+44
+RAJ            16:34:29.96     1
+DECJ           +44:50:13.5     1
+F0             0.0011887130813316923906     1
+F1             1.27597402711748654e-17     1
+PEPOCH         60366.003328958003
+DM             25.0
+POSEPOCH       60366
+EPHEM          DE440
+CLK            TT(BIPM2023)
+UNITS          TDB
+TZRMJD         60366.003328958003
+TZRFRQ         800
+TZRSITE        chime
